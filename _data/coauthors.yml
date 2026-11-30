@@ -1,3 +1,11 @@
 "calamoneri":
-  - firstname: ["Tiziana", "T.", "T. C.", "Tiziana"]
+  - firstname: ["Tiziana", "T.", "T. C.", "Tiziana Calamoneri"]
     url: https://calamo.di.uniroma1.it/
+
+"galesi":
+  - firstname: ["Nicola", "N.", "N. G.", "Nicola Galesi"]
+    url: https://sites.google.com/diag.uniroma1.it/nicolagalesi
+
+"lauria":
+  - firstname: ["Massimo", "M.", "M. L.", "Massimo Lauria"]
+    url: https://www.massimolauria.net/

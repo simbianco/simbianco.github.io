@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-10-23 18:00:00-0000
+date: 2026-05-28 10:00:00-0000
 inline: true
 related_posts: false
 ---
 
-:mortar_board: Just graduated! Check my Master thesis [here](https://raw.githubusercontent.com/exyss/msc-thesis/main/src/MSc_Thesis_Bianco.pdf)!
+End of the tutoring sessions for the "Algorithms Design" course, a.y. 2025/26

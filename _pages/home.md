@@ -14,7 +14,7 @@ profile:
         <a href="mailto:bianco.simone@outlook.it" title="Email" rel="external nofollow noopener" target="_blank"><i class="fa-solid fa-envelope"></i></a>
         <a href="https://www.linkedin.com/in/simone-bianco" title="LinkedIn" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
         <a href="https://orcid.org/0009-0000-7340-9470" title="ORCID" rel="external nofollow noopener" target="_blank"><i class="ai ai-orcid"></i></a>
-        <a href="https://github.com/exyss" title="GitHub" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://github.com/simbianco" title="GitHub" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a>
       </div>
     </div>
 
