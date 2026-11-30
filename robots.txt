@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://exyss.github.io/sitemap.xml
+Sitemap: https://simbianco.github.io/sitemap.xml
